@@ -8,6 +8,7 @@ Random scripts I vibe coded while doing CTFs/labs
 | `mimikatzparser.sh` | Extracts usernames, passwords, NTLM hashes, and credential pairs from Mimikatz output. |
 | `nmapparser.sh` | Converts standard Nmap output into a compact Markdown table of hosts and open ports. |
 | `pspy_buddy.sh` | Searches logs and common system locations for commands observed through pspy. |
+| `simple_http_server.py` | Python HTTP server with upload and download functionality. |
 
 ## Usage
 
