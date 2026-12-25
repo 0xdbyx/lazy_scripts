@@ -1,3 +1,8 @@
+# Start:    python3 simple_http_server.py
+# Upload:   curl -T file.txt http://<IP>:8000/
+# Download: wget http://<IP>:8000/file.txt
+# Browse:   http://<IP>:8000/
+
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
